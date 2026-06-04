@@ -1,0 +1,30 @@
+{
+  "name": "merge-to-1-pdf",
+  "version": "0.1.0",
+  "description": "A small Node.js CLI tool to merge multiple PDF files into one PDF.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "lint": "echo \"No lint configured yet\""
+  },
+  "bin": {
+    "merge-to-1-pdf": "dist/index.js"
+  },
+  "keywords": [
+    "pdf",
+    "merge",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "pdf-lib": "^1.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.5.4"
+  }
+}
