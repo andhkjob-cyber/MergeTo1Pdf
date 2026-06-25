@@ -1,0 +1,1 @@
+in workspace mergeto1pdf, please generate python program mergeTo1Pdf.py. merge all pdf files in folder C:\tmp\mergePdf\all into 1 pdf file in C:\tmp\mergePdf\1\a.pdf. order by pdf files in file name asending order

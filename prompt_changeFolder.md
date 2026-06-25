@@ -1,0 +1,17 @@
+please create a python program changeFolder.py. Do below
+- delete pdf files in below 7 folder
+    - C:\tmp\mergePdf\SC_folders\HK
+    - C:\tmp\mergePdf\SC_folders\SZ
+    - C:\tmp\mergePdf\SC_folders\MO
+    - C:\tmp\mergePdf\SC_folders\IR
+    - C:\tmp\mergePdf\SC_folders\VN
+    - C:\tmp\mergePdf\SC_folders\SH
+    - C:\tmp\mergePdf\SC_folders\TH
+- read all PDF files in C:\tmp\mergePdf\SC
+- Move pdf file with first letter "1" to C:\tmp\mergePdf\SC_folders\HK
+- Move pdf file with first letter "3" to C:\tmp\mergePdf\SC_folders\SZ
+- Move pdf file with first letter "4" to C:\tmp\mergePdf\SC_folders\MO
+- Move pdf file with first letter "5" to C:\tmp\mergePdf\SC_folders\IR
+- Move pdf file with first letter "6" to C:\tmp\mergePdf\SC_folders\VN
+- Move pdf file with first letter "7" to C:\tmp\mergePdf\SC_folders\SH
+- Move pdf file with first letter "8" to C:\tmp\mergePdf\SC_folders\TH

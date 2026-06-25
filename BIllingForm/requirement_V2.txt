@@ -1,0 +1,22 @@
+Requirement: 
+- Please update breakBillingFormTierPricingDesc.py
+    - 2nd substring2 has 3 formats:
+        - format1: <from> - <to> <Unit>, where <from> is starting range, save to variable rangeFrom, <to> is ending range, save to variable rangeTo, unit save to variable unit1
+        - format2: > <from> <unit>, where <from> is starting range, save to variable rangeFrom, rangeTo set to blank, unit save to variable unit1
+        - format3: 0 <unit> no chrage, in this case 0 is both starting range and end range, save 0 to variable rangeFrom, rangeTo, unit save to variable unit1, amount = 0, curreny = previous record substring2 currency
+    - 3rd substring2 is <currency><amount>
+        - currency can be values: HKD, THB, MOP, RMB, VND, INR, USD. save to variable currency
+        - amount is float number, save to variable amount. if more than 1000, amount may have ",". 4 decimal places
+- output file format
+    - add 1 more column unit to output file
+    - output file format
+        - 1st row is header
+        - column A: 1st row named "VendorCode". content  is column D from input file
+        - column B: 1st row named "BuyerCode". content is column F from input file
+        - column C: 1st row named "Tier". variable tier
+        - column D: 1st row named "rangeFrom". variable rangefrom
+        - column E: 1st row named "rangeTo". variable rangeTo
+        - column F: 1st row named "Unit". variable unit1
+        - column G: 1st row named "currency". variable currency
+        - column H: 1st row named "Amount". variable amount
+        - column I: 1st row named "TierHeader". variable tierHead1
